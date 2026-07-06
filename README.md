@@ -25,11 +25,13 @@ Authentication flaws, and Access Control issues.
 
 - **Burp Suite Community Edition** — primary tool for intercepting, 
   analyzing, and manipulating HTTP requests
-- Practice environments: PortSwigger Web Security Academy, TryHackMe
+- Practice environments: PortSwigger Web Security Academy
 
 ## Repository Structure
 
-
+├── portswigger/        # Lab write-ups from PortSwigger Web Security Academy
+├── methodology/        # Personal checklists and testing methodology notes
+└── tools/              # Helper scripts (if any)
 
 ## Status
 
