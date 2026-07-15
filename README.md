@@ -28,11 +28,11 @@ Authentication flaws, and Access Control issues.
 - Practice environments: PortSwigger Web Security Academy
 
 ## Repository Structure
-
+```
 ├── portswigger/        # Lab write-ups from PortSwigger Web Security Academy
 ├── methodology/        # Personal checklists and testing methodology notes
 └── tools/              # Helper scripts (if any)
-
+```
 ## Status
 
 🚧 Actively updated as I progress through labs and certifications.
